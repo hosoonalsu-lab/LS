@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrix Consult - عرض تقديمي</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: #f0f4f8;
+        }
+
+        .slide-section {
+            min-height: 100vh;
+            width: 100%;
+            padding: 5rem 2rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 1px solid #e5e7eb;
+            background-color: #f8f9fa;
+        }
+
+        .slide-section:last-child {
+            border-bottom: none;
+        }
+        
+        .slide-card {
+            background-color: white;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.05), 0 4px 6px -4px rgb(0 0 0 / 0.05);
+            width: 100%;
+            max-width: 1200px;
+            padding: 4rem;
+            min-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .text-primary { color: #0d3d56; }
+        .text-secondary { color: #5a7d8c; }
+        .bg-accent { background-color: #17c3b2; }
+        
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate-item {
+            animation-name: fadeInUp;
+            animation-duration: 0.8s;
+            animation-fill-mode: both;
+            animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        .delay-1 { animation-delay: 0.2s; }
+        .delay-2 { animation-delay: 0.4s; }
+        .delay-3 { animation-delay: 0.6s; }
+        .delay-4 { animation-delay: 0.8s; }
+        .delay-5 { animation-delay: 1s; }
+
+        @media (max-width: 768px) {
+            .slide-card {
+                padding: 2rem;
+                min-height: 80vh;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <main class="w-full">
+
+        <!-- Slide 1: Title -->
+        <section class="slide-section">
+            <div class="slide-card text-center">
+                <div class="absolute -bottom-20 -left-20 w-80 h-80 bg-teal-500/10 rounded-full"></div>
+                <div class="absolute -top-20 -right-20 w-80 h-80 bg-blue-900/10 rounded-full"></div>
+                <div class="z-10">
+                    <div class="inline-flex items-center justify-center gap-4 mb-6 animate-item">
+                        <svg class="w-20 h-20 text-primary" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zm0 11.5L2 8.5v6l10 5 10-5v-6L12 13.5z"/></svg>
+                    </div>
+                    <h1 class="text-6xl md:text-8xl font-black text-primary mb-4 animate-item delay-1">Matrix Consult</h1>
+                    <p class="text-2xl md:text-3xl font-bold text-secondary animate-item delay-2">نرسم ملامح الامتثال في اقتصاد المستقبل</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 2: Who We Are -->
+        <section class="slide-section">
+            <div class="slide-card text-center">
+                <h2 class="text-4xl md:text-5xl font-bold text-primary mb-6 animate-item">رؤيتنا</h2>
+                <p class="text-xl text-secondary max-w-4xl mb-12 animate-item delay-1">أن نكون البوصلة التي توجه الشركات نحو الريادة التشريعية في المملكة.</p>
+                <div class="w-full max-w-5xl bg-gray-50/70 p-8 rounded-2xl shadow-inner animate-item delay-2">
+                    <h3 class="text-2xl font-bold text-primary mb-3">رسالتنا</h3>
+                    <p class="text-secondary text-lg">تمكين الشركات من تحويل تحديات الامتثال إلى فرص تنافسية، عبر حلول تقنية مبتكرة وخبرات قانونية متجذرة.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: The Challenge -->
+        <section class="slide-section">
+            <div class="slide-card text-center">
+                <h2 class="text-4xl md:text-5xl font-bold text-primary mb-12 animate-item">اقتصادٌ يتجدد.. وتشريعاتٌ تتسارع</h2>
+                <div class="w-full max-w-6xl grid md:grid-cols-3 gap-8">
+                    <div class="bg-white p-6 rounded-xl shadow-md border animate-item delay-1"><h3 class="font-bold text-lg text-primary">ديناميكية تنظيمية</h3><p class="text-secondary mt-2">إصدارات متلاحقة من SAMA, CMA, و PDPL تتطلب يقظة دائمة.</p></div>
+                    <div class="bg-white p-6 rounded-xl shadow-md border animate-item delay-2"><h3 class="font-bold text-lg text-primary">مخاطر مستحدثة</h3><p class="text-secondary mt-2">الأمن السيبراني وحماية البيانات لم تعد خياراً، بل ضرورة استراتيجية.</p></div>
+                    <div class="bg-white p-6 rounded-xl shadow-md border animate-item delay-3"><h3 class="font-bold text-lg text-primary">توقعات استثمارية</h3><p class="text-secondary mt-2">الحوكمة الرشيدة هي لغة الثقة مع المستثمرين والشركاء العالميين.</p></div>
+                </div>
+                <p class="mt-16 text-2xl font-semibold text-primary animate-item delay-4">في خضم هذا التحول، كيف تضمن لمنشأتك موقعاً في الصدارة؟</p>
+            </div>
+        </section>
+
+        <!-- Slide 4: Core Services -->
+        <section class="slide-section">
+            <div class="slide-card text-center">
+                <h2 class="text-4xl md:text-5xl font-bold text-primary mb-4 animate-item">حلولٌ تعيد تعريف الامتثال</h2>
+                <p class="text-xl text-secondary mb-12 animate-item delay-1">منصة واحدة.. ويقينٌ شامل</p>
+                <div class="grid md:grid-cols-3 gap-8 w-full max-w-6xl">
+                    <div class="bg-white rounded-2xl p-8 shadow-lg border-b-8 border-accent transform hover:-translate-y-2 transition-transform animate-item delay-2"><h3 class="text-2xl font-bold text-primary mb-3">هندسة الثقة الرقمية (PDPL)</h3><p class="text-secondary">امتثال يتجاوز النصوص لبناء علاقة متينة مع عملائك.</p></div>
+                    <div class="bg-white rounded-2xl p-8 shadow-lg border-b-8 border-blue-800 transform hover:-translate-y-2 transition-transform animate-item delay-3"><h3 class="text-2xl font-bold text-primary mb-3">صياغة الحصانة السيبرانية (SAMA)</h3><p class="text-secondary">بنية تحتية رقمية منيعة تدعم نمو أعمالك بأمان.</p></div>
+                    <div class="bg-white rounded-2xl p-8 shadow-lg border-b-8 border-gray-400 transform hover:-translate-y-2 transition-transform animate-item delay-4"><h3 class="text-2xl font-bold text-primary mb-3">إرساء الحوكمة الاستراتيجية (CMA)</h3><p class="text-secondary">تحويل الالتزامات إلى قرارات استراتيجية تعزز القيمة.</p></div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Slide 5: Competitive Advantage -->
+        <section class="slide-section">
+            <div class="slide-card text-center">
+                <h2 class="text-4xl md:text-5xl font-bold text-primary mb-12 animate-item">لماذا Matrix Consult؟</h2>
+                <div class="grid md:grid-cols-3 gap-8 w-full max-w-6xl">
+                    <div class="bg-gray-50/70 p-8 rounded-2xl shadow-inner animate-item delay-1">
+                        <h3 class="font-bold text-xl text-primary mb-3">خبراء هجينون (Legal-Tech)</h3>
+                        <p class="text-secondary">نجمع بين العقلية القانونية الدقيقة والخبرة التقنية المتقدمة، لتقديم حلولٍ عملية وليست نظرية.</p>
+                    </div>
+                    <div class="bg-gray-50/70 p-8 rounded-2xl shadow-inner border-b-8 border-accent animate-item delay-2">
+                        <h3 class="font-bold text-xl text-primary mb-3">الامتثال كخدمة (CaaS)</h3>
+                        <p class="text-secondary">نموذج عمل سبّاق يحول الامتثال من عبء تشغيلي إلى أصل استراتيجي قابل للقياس.</p>
+                    </div>
+                    <div class="bg-gray-50/70 p-8 rounded-2xl shadow-inner animate-item delay-3">
+                        <h3 class="font-bold text-xl text-primary mb-3">رؤية محلية بعمق عالمي</h3>
+                        <p class="text-secondary">نطبق أفضل الممارسات الدولية بما يتوافق تماماً مع خصوصية وديناميكية السوق السعودي.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: PDPL Service -->
+        <section class="slide-section">
+            <div class="slide-card grid md:grid-cols-2 gap-12 items-center">
+                <div class="animate-item">
+                    <h2 class="text-4xl font-bold text-primary mb-6">هندسة الثقة الرقمية (PDPL)</h2>
+                    <ul class="space-y-4 text-lg text-secondary list-disc list-inside">
+                        <li>تشخيص فجوات الامتثال بدقة.</li>
+                        <li>بناء سياسات الخصوصية وسجلات المعالجة.</li>
+                        <li>تنفيذ تقييمات أثر حماية البيانات (DPIA).</li>
+                        <li>تأهيل الكوادر البشرية بثقافة الخصوصية.</li>
+                    </ul>
+                </div>
+                <div class="animate-item delay-1 text-center flex flex-col items-center justify-center p-8 bg-gray-50/60 rounded-2xl shadow-inner border border-gray-200 h-full">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-24 h-24 text-primary mb-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                    </svg>
+                    <p class="text-2xl font-semibold text-secondary max-w-sm">امتثال PDPL ليس مجرد التزام، بل هو أساس سمعتك الرقمية.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: SAMA Service -->
+        <section class="slide-section">
+            <div class="slide-card grid md:grid-cols-2 gap-12 items-center">
+                 <div class="animate-item">
+                    <h2 class="text-4xl font-bold text-primary mb-6">صياغة الحصانة السيبرانية (SAMA)</h2>
+                    <ul class="space-y-4 text-lg text-secondary list-disc list-inside">
+                        <li>قياس نضج الدفاعات السيبرانية.</li>
+                        <li>تصميم استراتيجيات وسياسات أمن استباقية.</li>
+                        <li>بناء خطط الاستجابة للحوادث واستمرارية الأعمال.</li>
+                        <li>محاكاة التهديدات لضمان الجاهزية القصوى.</li>
+                    </ul>
+                </div>
+                <div class="animate-item delay-1 text-center flex flex-col items-center justify-center p-8 bg-gray-50/60 rounded-2xl shadow-inner border border-gray-200 h-full">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-24 h-24 text-primary mb-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-1.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25A2.25 2.25 0 015.25 3h13.5A2.25 2.25 0 0121 5.25z"></path>
+                    </svg>
+                    <p class="text-2xl font-semibold text-secondary max-w-sm">في عالم مترابط، أمنك السيبراني هو ركيزة استمرارية أعمالك.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 8: CMA Service -->
+        <section class="slide-section">
+            <div class="slide-card grid md:grid-cols-2 gap-12 items-center">
+                <div class="animate-item">
+                    <h2 class="text-4xl font-bold text-primary mb-6">إرساء الحوكمة الاستراتيجية (CMA)</h2>
+                    <ul class="space-y-4 text-lg text-secondary list-disc list-inside">
+                        <li>تصميم هياكل حوكمة مرنة وفعالة.</li>
+                        <li>صياغة مواثيق عمل مجالس الإدارة واللجان.</li>
+                        <li>تطوير أطر إدارة المخاطر والرقابة الداخلية.</li>
+                        <li>تقديم استشارات استراتيجية للقيادات العليا.</li>
+                    </ul>
+                </div>
+                <div class="animate-item delay-1 text-center flex flex-col items-center justify-center p-8 bg-gray-50/60 rounded-2xl shadow-inner border border-gray-200 h-full">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-24 h-24 text-primary mb-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0012 9.75c-2.551 0-5.056.2-7.5.582V21M3 21h18M12 6.75h.008v.008H12V6.75z"></path>
+                    </svg>
+                    <p class="text-2xl font-semibold text-secondary max-w-sm">الحوكمة الفعالة هي المحرك الخفي للنمو المستدام وثقة المستثمرين.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Slide 9: Target Audience -->
+        <section class="slide-section">
+            <div class="slide-card text-center">
+                 <h2 class="text-4xl md:text-5xl font-bold text-primary mb-12 animate-item">شركاؤنا في النجاح</h2>
+                 <div class="grid grid-cols-2 md:grid-cols-4 gap-8 w-full max-w-7xl">
+                    <div class="bg-gray-50/70 p-6 rounded-2xl shadow-inner animate-item delay-1"><p class="text-lg font-semibold text-primary">الشركات المالية والتقنية (FinTech)</p></div>
+                    <div class="bg-gray-50/70 p-6 rounded-2xl shadow-inner animate-item delay-2"><p class="text-lg font-semibold text-primary">الشركات المدرجة والمقبلة على الإدراج</p></div>
+                    <div class="bg-gray-50/70 p-6 rounded-2xl shadow-inner animate-item delay-3"><p class="text-lg font-semibold text-primary">قطاع الرعاية الصحية والبيانات الحساسة</p></div>
+                    <div class="bg-gray-50/70 p-6 rounded-2xl shadow-inner animate-item delay-4"><p class="text-lg font-semibold text-primary">كل منشأة تطمح للريادة المؤسسية</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 10: Business Model -->
+        <section class="slide-section">
+            <div class="slide-card text-center">
+                <h2 class="text-4xl md:text-5xl font-bold text-primary mb-12 animate-item">نموذج أعمالنا: القيمة المستدامة</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 w-full max-w-7xl z-10">
+                     <div class="bg-white rounded-2xl p-6 shadow-md border transform transition-transform hover:scale-105 animate-item delay-1"><h3 class="text-xl font-bold text-primary mb-2">اشتراكات المنصة (SaaS)</h3><p class="text-secondary text-sm">إيرادات متكررة تضمن التدفق النقدي والنمو المتوقع.</p></div>
+                    <div class="bg-white rounded-2xl p-6 shadow-md border transform transition-transform hover:scale-105 animate-item delay-2"><h3 class="text-xl font-bold text-primary mb-2">الاستشارات الاستراتيجية</h3><p class="text-secondary text-sm">عقود قائمة على المشاريع لتقديم حلول عالية التخصص.</p></div>
+                    <div class="bg-white rounded-2xl p-6 shadow-md border transform transition-transform hover:scale-105 animate-item delay-3"><h3 class="text-xl font-bold text-primary mb-2">التأهيل المتقدم</h3><p class="text-secondary text-sm">برامج معرفية لبناء قدرات الامتثال الداخلية لدى عملائنا.</p></div>
+                    <div class="bg-white rounded-2xl p-6 shadow-md border transform transition-transform hover:scale-105 animate-item delay-4"><h3 class="text-xl font-bold text-primary mb-2">الشراكات B2B</h3><p class="text-secondary text-sm">تكامل مع شركات المحاماة والتقنية لتوسيع نطاق الوصول.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 11: Market & Financials -->
+        <section class="slide-section">
+            <div class="slide-card text-center">
+                 <h2 class="text-4xl md:text-5xl font-bold text-primary mb-12 animate-item">حجم الفرصة: سوق اليقين التنظيمي</h2>
+                 <div class="w-full max-w-7xl grid md:grid-cols-2 gap-8">
+                    <div class="bg-gray-50/80 rounded-3xl p-8 shadow-inner animate-item delay-1">
+                        <p class="text-2xl text-secondary">حجم سوق الامتثال التقني (RegTech) في المملكة بحلول 2033</p>
+                        <p class="text-6xl md:text-7xl font-black my-2 text-transparent bg-clip-text bg-gradient-to-r from-teal-500 to-blue-800">1.2 Billion USD</p>
+                    </div>
+                    <div class="bg-white rounded-2xl p-8 shadow-md border grid grid-cols-2 gap-6 animate-item delay-2">
+                        <div><h3 class="text-xl font-bold text-secondary mb-1">Annual Costs</h3><p class="text-3xl font-extrabold text-blue-800 font-mono">~1.25M SAR</p></div>
+                        <div><h3 class="text-xl font-bold text-secondary mb-1">Subscription Price</h3><p class="text-3xl font-extrabold text-blue-800 font-mono">50K SAR</p></div>
+                        <div class="col-span-2 bg-accent text-white rounded-xl p-4"><h3 class="text-xl font-bold mb-1">Breakeven Point</h3><p class="text-4xl font-extrabold font-mono">~25 Clients</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 12: Financial Projections -->
+        <section class="slide-section">
+            <div class="slide-card">
+                <h2 class="text-4xl md:text-5xl font-bold text-primary mb-8 animate-item text-center">التوقعات المالية: هيكل تكاليف مدروس</h2>
+                <div class="w-full max-w-5xl overflow-x-auto animate-item delay-1">
+                    <table class="w-full text-right border-collapse">
+                        <thead class="border-b-2 border-primary">
+                            <tr>
+                                <th class="p-4 text-lg font-bold text-primary">البند</th>
+                                <th class="p-4 text-lg font-bold text-primary">التكلفة السنوية (SAR)</th>
+                                <th class="p-4 text-lg font-bold text-secondary hidden md:table-cell">المرجع</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b border-gray-200"><td class="p-4">فريق تقني (1 خبير + 2 متوسطي الخبرة)</td><td class="p-4 font-mono font-bold">330,000</td><td class="p-4 text-sm text-gray-500 hidden md:table-cell">GulfTalent</td></tr>
+                            <tr class="border-b border-gray-200 bg-gray-50"><td class="p-4">فريق قانوني (2 مستشارين)</td><td class="p-4 font-mono font-bold">490,000</td><td class="p-4 text-sm text-gray-500 hidden md:table-cell">ERI / SalaryExpert</td></tr>
+                            <tr class="border-b border-gray-200"><td class="p-4">دعم فني / خدمة عملاء</td><td class="p-4 font-mono font-bold">72,000</td><td class="p-4 text-sm text-gray-500 hidden md:table-cell">Glassdoor/PayScale</td></tr>
+                            <tr class="border-b border-gray-200 bg-gray-50"><td class="p-4">اشتراكات التأمينات الاجتماعية (GOSI)</td><td class="p-4 font-mono font-bold">71,360</td><td class="p-4 text-sm text-gray-500 hidden md:table-cell">GOSI Rates</td></tr>
+                            <tr class="border-b border-gray-200"><td class="p-4">مكتب خاص بالرياض</td><td class="p-4 font-mono font-bold">78,000</td><td class="p-4 text-sm text-gray-500 hidden md:table-cell">Servcorp/Regus</td></tr>
+                            <tr class="border-b border-gray-200 bg-gray-50"><td class="p-4">استضافة وتراخيص سحابية</td><td class="p-4 font-mono font-bold">48,000</td><td class="p-4 text-sm text-gray-500 hidden md:table-cell">AWS / M365</td></tr>
+                            <tr class="border-b border-gray-200"><td class="p-4">أدوات وتشغيل متنوعة</td><td class="p-4 font-mono font-bold">36,000</td><td class="p-4 text-sm text-gray-500 hidden md:table-cell">تقديري</td></tr>
+                            <tr class="border-b border-gray-200 bg-gray-50"><td class="p-4">تسويق (8% من الإيرادات السنوية المتوقعة)</td><td class="p-4 font-mono font-bold">120,000</td><td class="p-4 text-sm text-gray-500 hidden md:table-cell">SaaS Benchmarks</td></tr>
+                        </tbody>
+                        <tfoot class="border-t-2 border-primary">
+                            <tr>
+                                <td class="p-4 text-xl font-extrabold text-primary">الإجمالي السنوي</td>
+                                <td class="p-4 text-2xl font-extrabold text-blue-800 font-mono">1,245,360</td>
+                                <td class="p-4 hidden md:table-cell"></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 13: Why Invest? -->
+        <section class="slide-section">
+            <div class="slide-card">
+                 <h2 class="text-4xl md:text-5xl font-bold text-primary mb-10 animate-item text-center">لماذا الآن هو الوقت الأمثل للاستثمار؟</h2>
+                 <div class="w-full max-w-5xl grid md:grid-cols-2 gap-6">
+                    <div class="bg-white p-6 rounded-xl shadow-md border animate-item delay-1"><h3 class="font-bold text-lg text-primary mb-2">نموذج SaaS قابل للتوسع</h3><p class="text-secondary">إيرادات متكررة وهامش ربح ينمو مع كل عميل جديد.</p></div>
+                    <div class="bg-white p-6 rounded-xl shadow-md border animate-item delay-2"><h3 class="font-bold text-lg text-primary mb-2">سوق محفز برؤية 2030</h3><p class="text-secondary">التحول الاقتصادي يفرض الحاجة للامتثال والحوكمة كأولوية وطنية.</p></div>
+                    <div class="bg-white p-6 rounded-xl shadow-md border animate-item delay-3"><h3 class="font-bold text-lg text-primary mb-2">حاجز دخول معرفي وتقني</h3><p class="text-secondary">مزيجنا من الخبرة القانونية والمنصة التقنية يصعب استنساخه.</p></div>
+                    <div class="bg-white p-6 rounded-xl shadow-md border animate-item delay-4"><h3 class="font-bold text-lg text-primary mb-2">اقتصاديات وحدة جذابة</h3><p class="text-secondary">نقطة تعادل سريعة ومسار واضح نحو الربحية العالية.</p></div>
+                 </div>
+            </div>
+        </section>
+
+        <!-- Slide 14: The Ask -->
+        <section class="slide-section">
+            <div class="slide-card grid md:grid-cols-2 gap-12 items-center">
+                <div class="animate-item">
+                    <h2 class="text-4xl font-bold text-primary mb-6">استثمارنا التالي: من التأسيس إلى الريادة</h2>
+                    <p class="text-xl text-secondary mb-8">نسعى للحصول على استثمار أولي لدفع عجلة النمو وتحقيق أهدافنا الطموحة.</p>
+                     <div class="bg-gray-50/70 p-6 rounded-2xl shadow-inner">
+                        <p class="text-2xl text-secondary">الجولة التأسيسية (Seed Round)</p>
+                        <p class="text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-teal-500 to-blue-800">1.5M SAR</p>
+                    </div>
+                </div>
+                <div class="space-y-4 animate-item delay-1">
+                    <div class="bg-white p-4 rounded-xl shadow-md border">
+                        <div class="flex justify-between items-center mb-1">
+                            <h4 class="font-bold text-primary">تسريع تطوير المنتج (40%)</h4>
+                            <span class="font-mono text-secondary">600K SAR</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2.5"><div class="bg-accent h-2.5 rounded-full" style="width: 40%"></div></div>
+                    </div>
+                     <div class="bg-white p-4 rounded-xl shadow-md border">
+                        <div class="flex justify-between items-center mb-1">
+                            <h4 class="font-bold text-primary">بناء محرك النمو (30%)</h4>
+                            <span class="font-mono text-secondary">450K SAR</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2.5"><div class="bg-blue-800 h-2.5 rounded-full" style="width: 30%"></div></div>
+                    </div>
+                     <div class="bg-white p-4 rounded-xl shadow-md border">
+                        <div class="flex justify-between items-center mb-1">
+                            <h4 class="font-bold text-primary">استقطاب المواهب والعمليات (30%)</h4>
+                            <span class="font-mono text-secondary">450K SAR</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2.5"><div class="bg-gray-400 h-2.5 rounded-full" style="width: 30%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Slide 15: The Team -->
+        <section class="slide-section">
+            <div class="slide-card">
+                <h2 class="text-4xl md:text-5xl font-bold text-primary mb-4 animate-item">الفريق: العقول وراء الرؤية</h2>
+                <p class="text-xl text-secondary mb-12 animate-item delay-1">خبرات قانونية شابة، وطموحٌ يرسم المستقبل</p>
+                <div class="flex flex-wrap items-stretch justify-center gap-6 w-full max-w-7xl">
+                    <div class="w-full md:w-80 text-center bg-white p-6 rounded-xl shadow-md border flex flex-col justify-between animate-item delay-1">
+                        <div>
+                            <h3 class="text-xl font-bold text-primary">وتين السفياني</h3>
+                            <p class="text-accent mt-1 font-semibold">شريك مؤسس</p>
+                            <p class="text-secondary text-sm mt-3">بكالوريوس في القانون من جامعة الملك عبدالعزيز. خريجة برنامج القيادات الشابة.</p>
+                        </div>
+                        <a href="https://www.linkedin.com/in/wateen-alsufyani-291b332b1" target="_blank" class="mt-4 text-blue-600 hover:text-blue-800 transition-colors inline-block">
+                            <svg class="w-6 h-6 inline-block" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                    </div>
+                    <div class="w-full md:w-80 text-center bg-white p-6 rounded-xl shadow-md border flex flex-col justify-between animate-item delay-2">
+                        <div>
+                            <h3 class="text-xl font-bold text-primary">رنا الحربي</h3>
+                            <p class="text-accent mt-1 font-semibold">شريك مؤسس</p>
+                            <p class="text-secondary text-sm mt-3">بكالوريوس قانون من جامعة القصيم. خريجة برنامج القيادات الشابة.</p>
+                        </div>
+                        <a href="http://linkedin.com/in/rana-alharbi5" target="_blank" class="mt-4 text-blue-600 hover:text-blue-800 transition-colors inline-block">
+                            <svg class="w-6 h-6 inline-block" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                    </div>
+                    <div class="w-full md:w-80 text-center bg-white p-6 rounded-xl shadow-md border flex flex-col justify-between animate-item delay-3">
+                        <div>
+                            <h3 class="text-xl font-bold text-primary">محمد الدعجاني</h3>
+                            <p class="text-accent mt-1 font-semibold">شريك مؤسس</p>
+                            <p class="text-secondary text-sm mt-3">بكالوريوس قانون جامعة الملك سعود. خريج القيادات القانونية الشابة.</p>
+                        </div>
+                        <a href="https://www.linkedin.com/in/mohammed-aldajani-6bb9702a5" target="_blank" class="mt-4 text-blue-600 hover:text-blue-800 transition-colors inline-block">
+                            <svg class="w-6 h-6 inline-block" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                    </div>
+                    <div class="w-full md:w-80 text-center bg-white p-6 rounded-xl shadow-md border flex flex-col justify-between animate-item delay-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-primary">سارة المشعلي</h3>
+                            <p class="text-accent mt-1 font-semibold">شريك مؤسس</p>
+                            <p class="text-secondary text-sm mt-3">بكالوريوس قانون جامعة الملك سعود. خريجة القيادات القانونية الشابة.</p>
+                        </div>
+                         <a href="https://www.linkedin.com/in/sara-almashali-841655260" target="_blank" class="mt-4 text-blue-600 hover:text-blue-800 transition-colors inline-block">
+                            <svg class="w-6 h-6 inline-block" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                    </div>
+                    <div class="w-full md:w-80 text-center bg-white p-6 rounded-xl shadow-md border flex flex-col justify-between animate-item delay-5">
+                        <div>
+                            <h3 class="text-xl font-bold text-primary">عبدالرحمن الدخيّل</h3>
+                            <p class="text-accent mt-1 font-semibold">شريك مؤسس</p>
+                            <p class="text-secondary text-sm mt-3">بكالوريوس قانون جامعة الملك سعود. خريج القيادات القانونية الشابة.</p>
+                        </div>
+                        <a href="https://www.linkedin.com/in/abdulrahman-aldukhail-76034a304" target="_blank" class="mt-4 text-blue-600 hover:text-blue-800 transition-colors inline-block">
+                            <svg class="w-6 h-6 inline-block" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 16: Project Timeline -->
+        <section class="slide-section">
+            <div class="slide-card text-center">
+                <h2 class="text-4xl md:text-5xl font-bold text-primary mb-16 animate-item">خارطة الطريق: من الفكرة إلى التأثير</h2>
+                <div class="w-full max-w-7xl flex flex-col md:flex-row justify-between items-start md:items-center relative">
+                    <div class="absolute top-10 left-0 w-full h-1 bg-gray-300 hidden md:block z-0"></div>
+                    <div class="absolute top-0 right-10 w-1 h-full bg-gray-300 md:hidden z-0"></div>
+                    <div class="relative z-10 text-center w-full md:w-64 mb-8 md:mb-0 animate-item delay-1">
+                        <div class="w-20 h-20 bg-accent/20 text-accent rounded-full flex items-center justify-center mx-auto text-2xl font-bold border-4 border-white shadow-md bg-white">1</div>
+                        <h3 class="mt-4 font-bold text-lg text-primary">المرحلة التأسيسية</h3>
+                        <p class="text-secondary text-sm px-2">إثبات المفهوم وبناء النسخة الأولية (MVP).</p>
+                    </div>
+                    <div class="relative z-10 text-center w-full md:w-64 mb-8 md:mb-0 animate-item delay-2">
+                        <div class="w-20 h-20 bg-accent/20 text-accent rounded-full flex items-center justify-center mx-auto text-2xl font-bold border-4 border-white shadow-md bg-white">2</div>
+                        <h3 class="mt-4 font-bold text-lg text-primary">دخول السوق</h3>
+                        <p class="text-secondary text-sm px-2">إطلاق المنصة وتأمين أول 10 عملاء.</p>
+                    </div>
+                    <div class="relative z-10 text-center w-full md:w-64 mb-8 md:mb-0 animate-item delay-3">
+                        <div class="w-20 h-20 bg-accent/20 text-accent rounded-full flex items-center justify-center mx-auto text-2xl font-bold border-4 border-white shadow-md bg-white">3</div>
+                        <h3 class="mt-4 font-bold text-lg text-primary">مرحلة النمو</h3>
+                        <p class="text-secondary text-sm px-2">توسيع قاعدة العملاء وإضافة وحدات تحليلية.</p>
+                    </div>
+                    <div class="relative z-10 text-center w-full md:w-64 animate-item delay-4">
+                        <div class="w-20 h-20 bg-accent/20 text-accent rounded-full flex items-center justify-center mx-auto text-2xl font-bold border-4 border-white shadow-md bg-white">4</div>
+                        <h3 class="mt-4 font-bold text-lg text-primary">التوسع الإقليمي</h3>
+                        <p class="text-secondary text-sm px-2">النظر في التوسع الإقليمي وإضافة خدمات جديدة.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 17: Our Platform -->
+        <section class="slide-section">
+            <div class="slide-card text-center">
+                <h2 class="text-4xl md:text-5xl font-bold text-primary mb-8 animate-item">المنصة: مركز التحكم في الامتثال</h2>
+                <p class="text-xl text-secondary max-w-3xl mb-12 animate-item delay-1">لوحة بيانات ذكية تحول التعقيدات التنظيمية إلى رؤى واضحة وقرارات صائبة.</p>
+                <div class="grid md:grid-cols-3 gap-8 w-full max-w-5xl mb-12">
+                    <div class="bg-white p-6 rounded-xl shadow-md border animate-item delay-2"><h3 class="font-bold text-lg text-primary">مؤشرات الامتثال لـ PDPL</h3></div>
+                    <div class="bg-white p-6 rounded-xl shadow-md border animate-item delay-3"><h3 class="font-bold text-lg text-primary">تحليلات مخاطر SAMA</h3></div>
+                    <div class="bg-white p-6 rounded-xl shadow-md border animate-item delay-4"><h3 class="font-bold text-lg text-primary">تقارير حوكمة CMA</h3></div>
+                </div>
+                <a href="#" target="_blank" class="bg-accent text-white font-bold py-4 px-10 rounded-full text-xl shadow-lg hover:shadow-xl hover:scale-105 transition-all animate-item delay-5">
+                    استعراض مباشر للمنصة
+                </a>
+            </div>
+        </section>
+
+        <!-- Slide 18: Next Steps -->
+        <section class="slide-section">
+            <div class="slide-card text-center">
+                <h2 class="text-4xl md:text-5xl font-bold text-primary mb-12 animate-item">خطوتنا التالية.. معًا</h2>
+                <div class="w-full max-w-6xl flex flex-col md:flex-row justify-center items-center gap-4">
+                    <div class="text-center animate-item delay-1"><div class="w-20 h-20 bg-accent/20 text-accent rounded-full flex items-center justify-center mx-auto text-2xl font-bold">1</div><p class="mt-4 font-semibold">اطلب استشارة</p></div>
+                    <div class="flex-1 h-1 bg-gray-300 animate-item delay-1 w-full md:w-auto mt-4 md:mt-0"></div>
+                    <div class="text-center animate-item delay-2 mt-8 md:mt-0"><div class="w-20 h-20 bg-accent/20 text-accent rounded-full flex items-center justify-center mx-auto text-2xl font-bold">2</div><p class="mt-4 font-semibold">جلسة تعريفية</p></div>
+                    <div class="flex-1 h-1 bg-gray-300 animate-item delay-2 w-full md:w-auto mt-4 md:mt-0"></div>
+                    <div class="text-center animate-item delay-3 mt-8 md:mt-0"><div class="w-20 h-20 bg-accent/20 text-accent rounded-full flex items-center justify-center mx-auto text-2xl font-bold">3</div><p class="mt-4 font-semibold">عرض مخصص</p></div>
+                </div>
+                <a href="#" class="mt-16 bg-accent text-white font-bold py-4 px-10 rounded-full text-xl shadow-lg hover:shadow-xl hover:scale-105 transition-all animate-item delay-4">
+                    لنبدأ حوارًا استثماريًا
+                </a>
+            </div>
+        </section>
+
+        <!-- Slide 19: Q&A -->
+        <section class="slide-section">
+            <div class="slide-card bg-gradient-to-br from-blue-900 to-teal-700 text-white">
+                <div class="text-center z-10">
+                    <h2 class="text-6xl font-black mb-6 animate-item">شكرًا لاهتمامكم</h2>
+                    <p class="text-8xl font-black opacity-80 animate-item delay-1">Q&A</p>
+                    <p class="text-2xl mt-4 animate-item delay-2">مستعدون للإجابة على أسئلتكم</p>
+                    <div class="mt-12 flex items-center justify-center flex-wrap gap-x-8 gap-y-2 animate-item delay-3">
+                        <span>info@matrixconsult.sa</span>
+                        <span>|</span>
+                        <span>www.matrixconsult.sa</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
+
